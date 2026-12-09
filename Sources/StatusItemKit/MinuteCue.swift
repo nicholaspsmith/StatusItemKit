@@ -25,7 +25,7 @@ public final class MinuteCue {
         "com.nicholaspsmith.ClaudeUsage",     // Archimedes blinks
         "com.nicholaspsmith.MacDaddy",        // Menu Pimp flashes his teeth
         "com.nicholaspsmith.SoundChain",      // Carol runs
-        "com.nicholaspsmith.VPNDNSMenuBar",   // Iguanamous licks
+        "com.nicholaspsmith.Iguanamous",      // Iguanamous licks
         "com.nicholaspsmith.BatteryTime",     // Volta blinks and sloshes
         "com.nicholaspsmith.ApolloMonitor",   // Apollo blinks
         "com.nicholaspsmith.KeyLight",        // Lumen's rays shimmer

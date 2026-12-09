@@ -160,7 +160,7 @@ app's state. Each app offers it as `MeterStyle.character` in the Icon picker.
 | Call | App | Shows |
 |---|---|---|
 | `owl(session:weekly:)` | Claude Usage | Archimedes: eyelids close with the session fraction; the whites go bloodshot and the pupils run green → red with the weekly fraction. `owl(leftEye:rightEye:closure:)` makes each eye its own meter instead (lid, whites and pupil all follow that eye's fraction); `closure` lowers both lids for a blink. Both take `pupils:` to colour each pupil in place of the ramp. |
-| `iguana(tailscale:mullvad:acceptDNS:alert:lick:)` | VPN & DNS | Iguanamous on a branch: tail wrapped round it = Tailscale, tongue wrapped round it = Mullvad, cyan eye = accept-dns. Olive when nothing is connected, green when anything is, `alert` colour for Mullvad connecting or blocked. `iguana(color:tail:tongue:eyeLit:lick:)` takes the parts directly. |
+| `iguana(tailscale:mullvad:acceptDNS:alert:lick:)` | Iguanamous | Iguanamous on a branch: tail wrapped round it = Tailscale, tongue wrapped round it = Mullvad, cyan eye = accept-dns. Olive when nothing is connected, green when anything is, `alert` colour for Mullvad connecting or blocked. `iguana(color:tail:tongue:eyeLit:lick:)` takes the parts directly. |
 | `macDaddy(art:level:asleep:flourish:grin:)` | Mac Daddy | Menu Pimp from his illustrated art (`MacDaddyArt.load(from:)`): the hat is purple when cool, amber with a sweat drop when sweating, red with two drops when red-hot; greyed with a "z" when asleep. `macDaddy(level:asleep:flourish:grin:)` is the code-drawn fallback. |
 | `lumen(keycap:level:active:shimmer:)` | KeyLight | Lumen, a keycap in sunglasses from illustrated art, with eight rays drawn in code that light clockwise with the backlight level; `shimmer` sweeps a gleam round them. `key(level:active:)` is the code-drawn fallback. |
 | `monitorLizard(brightness:nightShift:tongue:…)` | Major Pane | Armonitor on a monitor whose screen fills blue with brightness, amber under Night Shift. |
@@ -178,7 +178,7 @@ deprecated forwarders to `iguana(…)` and `iguanaLickDuration`.
 
 Ten glyphs animate twice a minute, on the minute and the half minute: Archimedes blinks (Claude Usage), Menu
 Pimp grins with a gold gleam (Mac Daddy), Carol runs (SoundChain), Iguanamous
-licks (VPN & DNS), Volta blinks
+licks, Volta blinks
 while his charge sloshes (Battery Time), Apollo blinks (Apollo Monitor), a
 gleam sweeps round Lumen's rays (KeyLight), Manny focuses his lens (MacRecorder),
 Gertie opens her front door a crack (Homestead) and Major Pane salutes (Major Pane, formerly Panes; with its grid icon chosen,
@@ -453,7 +453,7 @@ together.
 | [Claude Usage](https://github.com/nicholaspsmith/claude-usage-menubar) | Claude Code plan limits, resets, and live agent sessions |
 | [Apollo Monitor](https://github.com/nicholaspsmith/apollo-monitor-menubar) | Apollo audio-interface monitor level |
 | [Battery Time](https://github.com/nicholaspsmith/battery-time-menubar) | Time remaining, power mode, and 24h usage |
-| [VPN & DNS](https://github.com/nicholaspsmith/vpn-dns-menubar) | An iguana for Mullvad + Tailscale state, with a DNS watcher |
+| [Iguanamous](https://github.com/nicholaspsmith/Iguanamous) | An iguana for Mullvad + Tailscale state, with a DNS watcher |
 | [Mac Daddy](https://github.com/nicholaspsmith/mac-daddy-menubar) | Kills media trackers, trashes stale downloads, reaps hung processes, watches the UA mixer engine, sweats as your process count climbs, and (optionally) a ⌘Space launcher for apps, arithmetic, unit conversions and emoji |
 | [KeyLight](https://github.com/nicholaspsmith/keylight-menubar) | Ctrl+brightness keys remapped to keyboard backlight |
 | [Homestead](https://github.com/nicholaspsmith/home-assistant-menubar) | Home Assistant dashboards and device controls in the menu |
