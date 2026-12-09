@@ -257,7 +257,7 @@ public enum CharacterIcon {
     /// red blocked.
     public static let dnsCyan = NSColor(srgbRed: 0.24, green: 0.83, blue: 0.93, alpha: 1)
 
-    /// VPN & DNS: Iguanamous the iguana on a branch, where each thing it does
+    /// Iguanamous (the VPN app): the iguana on a branch, where each thing it does
     /// is one connection.
     ///
     /// - Tailscale: the tail comes down off the back and wraps the branch.
